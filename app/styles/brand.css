@@ -1,0 +1,21 @@
+@font-face{font-family:'archivo';src:url(../fonts/archivo-latin-ext-wdth-normal.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:'archivo';src:url(../fonts/archivo-latin-wdth-normal.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+:root{
+  color-scheme:light;
+  --brand:#ffcf24;
+  --on:#17140d;
+  --ink:#17140d;
+  --accent:#4a2fd0;
+  --on-accent:#fff;
+  --soft:#fdebf1;
+  --deep:#4a2fd0;
+  --mark:#4a2fd0;
+  --foot:#17140d;
+  --hw:750;
+  --ls:-.025em;
+  --r:6px;
+  --head:'archivo';--body:'archivo';
+}
+h1,h2,.big,.price{font-stretch:110%}
+footer{--accent:#8f78ff}
+.who h2{font-size:clamp(1.6rem,2.8vw,2.2rem)}
