@@ -58,7 +58,7 @@ export default function PrivacyPage() {
             <h2>How long we keep it</h2>
             <p>For as long as you use the service. Ask us to delete your account and we will remove your data, except records we must keep by law.</p>
             <h2>Your choices</h2>
-            <p>You can ask to see, correct, export or delete your personal data, or withdraw consent, under India's Digital Personal Data Protection Act, 2023. Write to{" "}<a href="mailto:hello@bidlyra.com">hello@bidlyra.com</a>.</p>
+            <p>You can ask to see, correct, export or delete your personal data, or withdraw consent, under India's Digital Personal Data Protection Act, 2023. Write to{" "}<a href="mailto:kunj@bidlyra.in">kunj@bidlyra.in</a>.</p>
             <h2>Changes</h2>
             <p>If we change this policy in a way that affects you, we will update the date above and tell active customers by email.</p>
           </div>

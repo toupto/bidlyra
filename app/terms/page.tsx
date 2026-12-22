@@ -54,7 +54,7 @@ export default function TermsPage() {
             <h2>Governing law</h2>
             <p>These terms follow the laws of India, and disputes go to the courts of Ahmedabad, Gujarat.</p>
             <h2>Contact</h2>
-            <p>Questions about these terms:{" "}<a href="mailto:hello@bidlyra.com">hello@bidlyra.com</a>.</p>
+            <p>Questions about these terms:{" "}<a href="mailto:kunj@bidlyra.in">kunj@bidlyra.in</a>.</p>
           </div>
         </div>
       </section>

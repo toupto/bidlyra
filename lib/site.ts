@@ -1,6 +1,6 @@
 export const SITE_NAME = "Bidlyra";
 export const SITE_URL = "https://bidlyra.com";
-export const SITE_EMAIL = "hello@bidlyra.com";
+export const SITE_EMAIL = "kunj@bidlyra.in";
 
 // Paste a Formspree or Web3Forms URL here (or set NEXT_PUBLIC_FORM_ENDPOINT)
 // to receive form entries directly. While it is empty, forms prepare an

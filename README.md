@@ -29,6 +29,6 @@ Deploy to Vercel, Netlify or any Node host. Old `.html` addresses (such as `/pri
 ## Before going live
 
 1. If you buy a different domain, replace `bidlyra.com` in `lib/site.ts`, `app/layout.tsx`, `public/robots.txt` and `public/sitemap.xml`.
-2. Create the mailboxes hello@bidlyra.com and partners@bidlyra.com.
+2. Create the mailbox kunj@bidlyra.in.
 3. To receive form entries directly, set `NEXT_PUBLIC_FORM_ENDPOINT` to a Formspree or Web3Forms URL (or paste it into `lib/site.ts`). Until then, forms open the visitor's email app.
 4. Have the privacy policy and terms reviewed, and confirm the prices.

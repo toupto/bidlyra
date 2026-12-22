@@ -35,10 +35,8 @@ export default function ContactPage() {
         <div className="wrap split" style={{ alignItems: "start" }}>
           <div className="stackv">
             <h2>Email us directly</h2>
-            <p className="lead"><a href="mailto:hello@bidlyra.com">hello@bidlyra.com</a></p>
-            <p>For general questions, early access and demos.</p>
-            <p className="lead"><a href="mailto:partners@bidlyra.com">partners@bidlyra.com</a></p>
-            <p>For partnerships and integrations.</p>
+            <p className="lead"><a href="mailto:kunj@bidlyra.in">kunj@bidlyra.in</a></p>
+            <p>For general questions, early access, demos and partnerships.</p>
             <h3 style={{ marginTop: "16px" }}>It helps if you tell us</h3>
             <ul className="ticks">
               <li>Your product or service</li>

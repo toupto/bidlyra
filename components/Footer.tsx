@@ -37,7 +37,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="end"><span>©{" "}<span>{new Date().getFullYear()}</span>{" "}Bidlyra</span><span><a href="mailto:hello@bidlyra.com">hello@bidlyra.com</a></span><span>Ahmedabad, India</span></div>
+        <div className="end"><span>©{" "}<span>{new Date().getFullYear()}</span>{" "}Bidlyra</span><span><a href="mailto:kunj@bidlyra.in">kunj@bidlyra.in</a></span><span>Ahmedabad, India</span></div>
       </div>
     </footer>
   );
